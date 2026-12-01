@@ -1,11 +1,71 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T14:23:46.642148Z",
+  "generated_at": "2026-12-01T20:20:58.793961Z",
   "source_policy": "Allowlisted official RSS/Atom feeds only. Headlines and short feed summaries are unverified leads, not fact-checked knowledge. Matching titles are not proof of a claim.",
   "sources_checked": 5,
   "successful_sources": 5,
   "errors": [],
   "items": [
+    {
+      "id": "55cca4f94ef7368418f0",
+      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "published": "2026-12-01T17:00:05Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-01T20:20:58.793961Z"
+    },
+    {
+      "id": "0328b1c878360891d636",
+      "title": "Hubble Spots Sea of Stars",
+      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "published": "2026-12-01T16:13:32Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-01T20:20:58.793961Z"
+    },
+    {
+      "id": "d4f8cd0ea780fd43561d",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany Vulnerabilities Expand All + CVE-2026-128050 If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentia",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "published": "2026-12-01T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-01T20:20:58.793961Z"
+    },
+    {
+      "id": "2423b10694f5647ab346",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place. Read More 1 Affected Product OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-862 Missing Authorization CVSS Version Base Score Base Severity Vector String 3.1 9.1 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H 4.0 8.8 HIGH CVSS:4.0",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "published": "2026-12-01T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-01T20:20:58.793961Z"
+    },
+    {
+      "id": "a33a1b5bc30be12a076b",
+      "title": "WAGO OS Linux",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC200 G2 0750-821x-xxx-xxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on TP600 0762-420x-8000-000x, 0762-430x-8000-000x, 0762-520x-8000-000x, 0762-530x-8000-000x, 0762-620x-8000-000x, 0762-630x-8000-000x (CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on WP400 0762-340x (CVE-2026-80466, CVE-2026-8885",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "published": "2026-12-01T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-01T20:20:58.793961Z"
+    },
     {
       "id": "34ab8ce9e3727d5c99b3",
       "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
@@ -16,7 +76,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "f9427611223a2c89c077",
@@ -28,7 +88,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "db9ca0bd066af99cacb2",
@@ -40,7 +100,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "c7e396a1e52cd12b94bc",
@@ -52,7 +112,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -64,7 +124,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "ce76384f13a6ac276687",
@@ -76,7 +136,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "94f0ef1089c6f1019215",
@@ -88,7 +148,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "64c3b72d0f2226bba673",
@@ -100,7 +160,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "35e4bdcfb9b63d423707",
@@ -112,7 +172,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "8576c07f9c1ec37ead10",
@@ -124,7 +184,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "48c79f54c968bd80f0b9",
@@ -136,31 +196,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
-    },
-    {
-      "id": "e76113fb16324d653b1c",
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "published": "2026-11-27T15:01:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
-    },
-    {
-      "id": "da3a3bfc66f9d4fb6bfb",
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "published": "2026-11-27T14:22:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -172,7 +208,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "0e5c5d3fc41f6a6ae49a",
@@ -184,7 +220,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "8e7507ab4c3ad64355cf",
@@ -196,7 +232,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "96ed2904e0cb632e11bb",
@@ -208,7 +244,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -220,7 +256,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "ff97c1423c63cc1be0ac",
@@ -232,7 +268,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "0a7111497f409b3737c9",
@@ -244,7 +280,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "4beffb548d68d2751472",
@@ -256,7 +292,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "8144d7a997f6498a8eb2",
@@ -268,7 +304,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "ac388fb5195bf7cca681",
@@ -280,7 +316,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "e6f3014e9035d24b740b",
@@ -292,7 +328,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "c2750e1c8b7f4ddea3cd",
@@ -304,7 +340,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -316,7 +352,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "9b30d5f80ef64b03f6d8",
@@ -328,7 +364,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -340,7 +376,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "c835860f0f4d775fae78",
@@ -352,7 +388,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "49f8242b18444aa2e63e",
@@ -364,7 +400,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "b60129b13cc01f904732",
@@ -376,7 +412,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -388,67 +424,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
-    },
-    {
-      "id": "72268557946f1d1a7f16",
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA urges organizations to take the following actions: Identify affected Java installations. Review your software inventory for JDKs and Java runtimes, including those bundled with third-party applications or included in container images and appliances. Note: JDKs and Java runtimes may not appear as separate entries in software inventories. Apply relevant Java and vendor patches as soon as they are available, prioritizing internet-facing systems. If immediate patching is not feasible, implement temporary compensating controls, such as restricting and validating Base64 input at the application boundary, enforcing input-size limits, and limiting unauthenticated access. Review Oracle’s security advisory for guidance on patching and affected produ",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "published": "2026-11-17T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
-    },
-    {
-      "id": "e054ac863c5793b8c82e",
-      "title": "Dorsett Controls InfoScan",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan <=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298) CVSS Vendor Equipment v3 8.1 Dorsett Controls InfoScan 5 Vulnerabilities Improper Certificate Validation, Exposure of Sensitive System Information to an Unauthorized Control Sphere, Use of Hard-coded Cryptographic Key, Missing Authentication for Critical Function, Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117659 The InfoScan Electron desktop client improperly handles TLS certificate errors by accepting certificates without validating their trustworthiness. The client also configures Electron with nodeIntegration enabled, contextIsolatio",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "published": "2026-11-17T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
-    },
-    {
-      "id": "4588ad837963f7452a92",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based ",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "published": "2026-11-17T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
-    },
-    {
-      "id": "dde93c4101375139f347",
-      "title": "Siemens Mendix Studio Pro",
-      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix Studio Pro are affected: Mendix Studio Pro 11 vers:intdot/>=11.15.0|<11.16.0 (CVE-2026-112136, CVE-2026-112137) Mendix Studio Pro 11.12 vers:intdot/>=11.12.6|<11.12.7 (CVE-2026-112136, CVE-2026-112137) CVSS Vendor Equipment v3 8.8 Siemens Mendix Studio Pro 11 2 Vulnerabilities Binding to an Unrestricted IP Address, Cross-Site Request Forgery (CSRF) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-112136 The affected products MCP Server does not properly restrict its HTTP listener to the loopback interface, leaving it potentially exposed to remote systems. This could allow an attac",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "published": "2026-11-17T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
-    },
-    {
-      "id": "1bb42ab0e42e61f83da2",
-      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-      "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version. The following versions of Siemens .NET Client Library for SIMATIC S7 Webserver API are affected: .NET Client Library for SIMATIC S7 Webserver API vers:intdot/<3.3.61, vers:intdot/<3.3.62 (CVE-2026-85114, CVE-2026-85115) CVSS Vendor Equipment v3 7.5 Siemens .NET Client Library for SIMATIC S7 Webserver API 2 Vulnerabilities Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-85114 Affected applications do not properly validate filenames received from remote servers during ticket downloads. This could allow an attacker who can manipulate the ticket response to wri",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "published": "2026-11-17T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "9190a23522f4c05bdfc3",
@@ -460,7 +436,31 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
+    },
+    {
+      "id": "abf321ad6620093f67f5",
+      "title": "Siemens Industrial Software Products",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter: https://support.sw.siemens.com/en-US/knowledge-base/PL8869204 Polarion: https://support.sw.siemens.com/en-US/knowledge-base/PL8869197 Manufacturing Operations Center (Opcenter) and Process Preparation X: https://support.sw.siemens.com/en-US/knowledge-base/PL8869211 Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Software Products are affected: HyperLynx vers:all/* (CVE-2026-111497) Innexis Architecture Native Acceleration 2026 vers:all/* (CVE-2026-111497) Insights Hub vers:all/* (CVE-2026-111497) Opcenter Connect Electronics vers:all/* (CVE-2026-",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+      "published": "2026-11-17T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-01T20:20:58.793961Z"
+    },
+    {
+      "id": "91f8fd2a541554536441",
+      "title": "Siemens Industrial Automation Software Products",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Automation Software Products are affected: COMOS Walkinside vers:all/* (CVE-2026-111497) gDAP (gPROMS Digital Application Platform) vers:all/* () Project Server Web Administration Tool vers:all/* (CVE-2026-111497) SIMATIC BRAUMAT vers:intdot/>=8.2.0.1|<8.2.0.5 (CVE-2026-111497) SIMATIC Profiling Tool vers:all/* (CVE-2026-111497) SIMATIC SISTAR vers:intdot/>=8.2.0.1|<8.2.0.5 (CVE-2026-111497) SIMATIC WinCC Companion vers:all/* (CVE-2026-111497) SIMATIC WinCC OA V3",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "published": "2026-11-17T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "a3c6eb5f21fc0a3af995",
@@ -472,7 +472,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "e37a83c0a55715b40297",
@@ -484,7 +484,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "1f8eca6e26a0e683e35c",
@@ -496,7 +496,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "cd7fc286b519aadb3106",
@@ -508,7 +508,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "9df62a33f74045a6dae5",
@@ -520,7 +520,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "0b954475fa126c3a24ec",
@@ -532,7 +532,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "ec0276ff9db8b85faeeb",
@@ -544,7 +544,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "aef890617c92bb51c7ed",
@@ -556,7 +556,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "26eb1629bcdeba9197ba",
@@ -568,7 +568,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "02294328e30041414a3d",
@@ -580,7 +580,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "e6402c6c05059a349d5c",
@@ -592,7 +592,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "28c35a5e13961a527180",
@@ -604,7 +604,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "39432cd444f57ae6d75e",
@@ -616,7 +616,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "f2f1f7631bd454b7832b",
@@ -628,7 +628,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "9232a67dc9ad671ccdf8",
@@ -640,7 +640,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "669954757d7700cea8ad",
@@ -652,7 +652,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "46c1ab08e955e8499360",
@@ -664,7 +664,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "4ff5730860d70a0de135",
@@ -676,7 +676,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "6366c97bf45de0da5dc9",
@@ -688,7 +688,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "e0087cfed1bbc7187fd0",
@@ -700,7 +700,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "102fa62225750c364e63",
@@ -712,7 +712,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "09f27adf3f776d50b9d3",
@@ -724,7 +724,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "53f1277d13a3fac0ca80",
@@ -736,7 +736,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "f3f4935ba80eca86c991",
@@ -748,7 +748,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "906720de1fad91526eef",
@@ -760,7 +760,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "c867853f82a5999de7ae",
@@ -772,7 +772,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "566f0d795f177f81ec9c",
@@ -784,7 +784,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "f90ffb67626ad173d6fd",
@@ -796,7 +796,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "d3d66043fdcb35f4057d",
@@ -808,7 +808,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "beb09b9d78deff6a3589",
@@ -820,7 +820,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "dda08d1d5e6a04903c8d",
@@ -832,7 +832,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "289f736c35e4a33256e8",
@@ -844,7 +844,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "c5f99680362527299a18",
@@ -856,7 +856,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "aec6e5a5d9b94b027850",
@@ -868,7 +868,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "6083f757f1111b9bf295",
@@ -880,7 +880,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "8cb68c9149f761194381",
@@ -892,7 +892,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     },
     {
       "id": "b84ac5b0f3322f42f753",
@@ -904,7 +904,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-01T14:23:46.642148Z"
+      "checked_at": "2026-12-01T20:20:58.793961Z"
     }
   ]
 }
