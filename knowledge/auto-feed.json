@@ -1,11 +1,71 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T14:30:50.362402Z",
+  "generated_at": "2026-12-02T20:13:39.938271Z",
   "source_policy": "Allowlisted official RSS/Atom feeds only. Headlines and short feed summaries are unverified leads, not fact-checked knowledge. Matching titles are not proof of a claim.",
   "sources_checked": 5,
   "successful_sources": 5,
   "errors": [],
   "items": [
+    {
+      "id": "ab778a37e810aa4c7005",
+      "title": "Approach Above Africa",
+      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
+      "published": "2026-12-02T18:18:09Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-02T20:13:39.938271Z"
+    },
+    {
+      "id": "6d58240cd3857a06e3b3",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "published": "2026-12-02T17:55:37Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-02T20:13:39.938271Z"
+    },
+    {
+      "id": "24e9133b9f26c35fc372",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "published": "2026-12-02T17:04:56Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-02T20:13:39.938271Z"
+    },
+    {
+      "id": "bc2f2083c4e37a0ef114",
+      "title": "Test NOAA News Item",
+      "summary": "Test NOAA News Item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Download Image December 2, 2026 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque si",
+      "url": "https://www.noaa.gov/news/test-noaa-news-item",
+      "published": "2026-12-02T16:45:23Z",
+      "source": "NOAA News",
+      "domain": "noaa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-02T20:13:39.938271Z"
+    },
+    {
+      "id": "7c09fd363be37a334695",
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience: Identify key stakeholders across defense, federal, state, local and private sector organizations; Map mission dependencies and identify interdependencies and potential single points of failure; Establish durable relationships and information-sharing forums before a crisis occurs; Build resilience plans that document roles, escalation processes, fallback procedures and recovery priorities; ",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "published": "2026-12-02T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-02T20:13:39.938271Z"
+    },
     {
       "id": "6072800a5d97bb38ece1",
       "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
@@ -16,7 +76,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "681276e2601d22714075",
@@ -28,7 +88,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "29bef0aa6db8dbb2008b",
@@ -40,7 +100,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "55cca4f94ef7368418f0",
@@ -52,7 +112,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "0328b1c878360891d636",
@@ -64,7 +124,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "d4f8cd0ea780fd43561d",
@@ -76,7 +136,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "2423b10694f5647ab346",
@@ -88,7 +148,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "a33a1b5bc30be12a076b",
@@ -100,7 +160,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "34ab8ce9e3727d5c99b3",
@@ -112,7 +172,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "f9427611223a2c89c077",
@@ -124,19 +184,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
-    },
-    {
-      "id": "db9ca0bd066af99cacb2",
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
-      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-      "published": "2026-11-30T16:16:57Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "c7e396a1e52cd12b94bc",
@@ -148,7 +196,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -160,7 +208,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "ce76384f13a6ac276687",
@@ -172,31 +220,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
-    },
-    {
-      "id": "94f0ef1089c6f1019215",
-      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-      "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-      "published": "2026-11-30T05:05:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
-    },
-    {
-      "id": "64c3b72d0f2226bba673",
-      "title": "Alpenglow Bathes Himalayas in Gold",
-      "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-      "published": "2026-11-30T05:01:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -208,7 +232,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "0e5c5d3fc41f6a6ae49a",
@@ -220,7 +244,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "8e7507ab4c3ad64355cf",
@@ -232,7 +256,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "96ed2904e0cb632e11bb",
@@ -244,7 +268,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -256,7 +280,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "ff97c1423c63cc1be0ac",
@@ -268,7 +292,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "0a7111497f409b3737c9",
@@ -280,7 +304,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "4beffb548d68d2751472",
@@ -292,7 +316,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "8144d7a997f6498a8eb2",
@@ -304,7 +328,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "ac388fb5195bf7cca681",
@@ -316,7 +340,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "e6f3014e9035d24b740b",
@@ -328,7 +352,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "c2750e1c8b7f4ddea3cd",
@@ -340,7 +364,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -352,7 +376,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "9b30d5f80ef64b03f6d8",
@@ -364,7 +388,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -376,19 +400,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
-    },
-    {
-      "id": "c835860f0f4d775fae78",
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Runtime 1 Vulnerability Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-126088 In Autonomy Logic OpenPLC Runtime versions 4.2.4 and prior, a race condition allows multiple concurrent requests to pass the existence check before any user is committed, resulting in several unauthenticated admin accounts being created. Read More 1 Affected Product Autonomy Logic OpenPLC Runtime <=4.2.4 Product Status: known_affected Remediations Vendor fix Update to OpenPLC Runtime version 4.3.0 or later. Additional Metrics Relevant CWE: CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') CVS",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "published": "2026-11-19T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "49f8242b18444aa2e63e",
@@ -400,7 +412,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "b60129b13cc01f904732",
@@ -412,7 +424,19 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
+    },
+    {
+      "id": "c835860f0f4d775fae78",
+      "title": "Autonomy Logic OpenPLC Runtime",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Runtime 1 Vulnerability Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-126088 In Autonomy Logic OpenPLC Runtime versions 4.2.4 and prior, a race condition allows multiple concurrent requests to pass the existence check before any user is committed, resulting in several unauthenticated admin accounts being created. Read More 1 Affected Product Autonomy Logic OpenPLC Runtime <=4.2.4 Product Status: known_affected Remediations Vendor fix Update to OpenPLC Runtime version 4.3.0 or later. Additional Metrics Relevant CWE: CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') CVS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
+      "published": "2026-11-19T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -424,43 +448,31 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
-      "id": "9190a23522f4c05bdfc3",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information The following versions of Siemens RUGGEDCOM APE1808 are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-106175) CVSS Vendor Equipment v3 2.3 Siemens RUGGEDCOM APE1808 1 Vulnerability Double Free Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-106175 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Read More 1 Affected Product RUGGEDCOM APE1808 with Fortinet NGFW Product Status: known_affected Remediations Vendor fix Update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information Additional Metrics Relevant CWE: CWE-415 Double Free CV",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+      "id": "7d4d397db47ca5d20837",
+      "title": "Siemens SIMATIC WinCC",
+      "summary": "View CSAF Summary Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC WinCC are affected: SIMATIC WinCC V7.5 vers:all/* (CVE-2026-59082) SIMATIC WinCC V8.0 vers:all/* (CVE-2026-59082) SIMATIC WinCC V8.1 vers:all/* (CVE-2026-59082) CVSS Vendor Equipment v3 7.8 Siemens SIMATIC WinCC V7.5 1 Vulnerability Insufficient UI Warning of Dangerous Operations Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-59082 Affected devices implicitly execute active content when opening files. This could allow an attacker to make the user execute arbitrary code on the device. Read More 3 Affected Products SIMATIC WinCC V7.5 Product Status: known_affected Remediations Mitigation The affected product may be operated only by personnel qualified for the specific task in accordance wi",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
       "published": "2026-11-17T12:00:00Z",
       "source": "CISA Cybersecurity Advisories",
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
-      "id": "abf321ad6620093f67f5",
-      "title": "Siemens Industrial Software Products",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter: https://support.sw.siemens.com/en-US/knowledge-base/PL8869204 Polarion: https://support.sw.siemens.com/en-US/knowledge-base/PL8869197 Manufacturing Operations Center (Opcenter) and Process Preparation X: https://support.sw.siemens.com/en-US/knowledge-base/PL8869211 Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Software Products are affected: HyperLynx vers:all/* (CVE-2026-111497) Innexis Architecture Native Acceleration 2026 vers:all/* (CVE-2026-111497) Insights Hub vers:all/* (CVE-2026-111497) Opcenter Connect Electronics vers:all/* (CVE-2026-",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+      "id": "e054ac863c5793b8c82e",
+      "title": "Dorsett Controls InfoScan",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan <=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298) CVSS Vendor Equipment v3 8.1 Dorsett Controls InfoScan 5 Vulnerabilities Improper Certificate Validation, Exposure of Sensitive System Information to an Unauthorized Control Sphere, Use of Hard-coded Cryptographic Key, Missing Authentication for Critical Function, Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117659 The InfoScan Electron desktop client improperly handles TLS certificate errors by accepting certificates without validating their trustworthiness. The client also configures Electron with nodeIntegration enabled, contextIsolatio",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
       "published": "2026-11-17T12:00:00Z",
       "source": "CISA Cybersecurity Advisories",
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
-    },
-    {
-      "id": "91f8fd2a541554536441",
-      "title": "Siemens Industrial Automation Software Products",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Automation Software Products are affected: COMOS Walkinside vers:all/* (CVE-2026-111497) gDAP (gPROMS Digital Application Platform) vers:all/* () Project Server Web Administration Tool vers:all/* (CVE-2026-111497) SIMATIC BRAUMAT vers:intdot/>=8.2.0.1|<8.2.0.5 (CVE-2026-111497) SIMATIC Profiling Tool vers:all/* (CVE-2026-111497) SIMATIC SISTAR vers:intdot/>=8.2.0.1|<8.2.0.5 (CVE-2026-111497) SIMATIC WinCC Companion vers:all/* (CVE-2026-111497) SIMATIC WinCC OA V3",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "published": "2026-11-17T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "a3c6eb5f21fc0a3af995",
@@ -472,7 +484,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "e37a83c0a55715b40297",
@@ -484,43 +496,31 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "1f8eca6e26a0e683e35c",
       "title": "NOAA Voices at the 2026 Oral History Association Annual Meeting",
-      "summary": "NOAA Voices at the 2026 Oral History Association Annual Meeting The 60th Annual Oral History Association Meeting will take place October 14–17, 2026, in Portland, Oregon. This year’s theme, “Landscapes of Memory,” explores relationships among place, memory, movement, and changing environmental, political, and cultural landscapes. NOAA Voices Oral Historian and Archivist Molly Graham is serving as a program co-chair, and many NOAA Voices project partners will be among the presenters and attendees. Registration is now open. Learn more, view the program, and register at the OHA Annual Meeting website. Download Image EXT link test NOAA Voices News 0 Off",
+      "summary": "NOAA Voices at the 2026 Oral History Association Annual Meeting The 60th Annual Oral History Association Meeting will take place October 14–17, 2026, in Portland, Oregon. This year’s theme, “Landscapes of Memory,” explores relationships among place, memory, movement, and changing environmental, political, and cultural landscapes. NOAA Voices Oral Historian and Archivist Molly Graham is serving as a program co-chair, and many NOAA Voices project partners will be among the presenters and attendees. Registration is now open. Learn more, view the program, and register at the OHA Annual Meeting website. Download Image November 10, 2026 EXT link test NOAA Voices News 0 Off",
       "url": "https://www.noaa.gov/news/noaa-voices-at-2026-oral-history-association-annual-meeting-ext",
       "published": "2026-11-06T11:59:56Z",
       "source": "NOAA News",
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "cd7fc286b519aadb3106",
       "title": "University of Alaska Fairbanks Oral History Program's Project Jukebox",
-      "summary": "University of Alaska Fairbanks Oral History Program's Project Jukebox We are excited to partner with the University of Alaska Fairbanks Oral History Program's Project Jukebox to co-locate selected oral histories, expanding access to one of the nation's most innovative digital oral history collections, where interviews are integrated with photographs, maps, and place-based storytelling to document Alaska's diverse communities, cultures, and changing environments. Download Image EXT link test NOAA Voices News 0 Off",
+      "summary": "University of Alaska Fairbanks Oral History Program's Project Jukebox We are excited to partner with the University of Alaska Fairbanks Oral History Program's Project Jukebox to co-locate selected oral histories, expanding access to one of the nation's most innovative digital oral history collections, where interviews are integrated with photographs, maps, and place-based storytelling to document Alaska's diverse communities, cultures, and changing environments. Download Image November 4, 2026 EXT link test NOAA Voices News 0 Off",
       "url": "https://www.noaa.gov/news/project-jukebox-ext",
       "published": "2026-11-06T11:54:13Z",
       "source": "NOAA News",
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
-    },
-    {
-      "id": "9df62a33f74045a6dae5",
-      "title": "NOAA weather modeling hits key milestone with Rapid Refresh Forecast System debut",
-      "summary": "NOAA weather modeling hits key milestone with Rapid Refresh Forecast System debut RRFS delivers earlier, more accurate forecasts to support protection of life, property November 5, 2026 A shelf cloud and thunderstorm cross the Hudson River from Jersey City, New Jersey, into lower Manhattan, seen from the 86th-floor observation deck of the Empire State Building on August 07, 2026, in New York City. (Image credit: Gary Hershorn/Getty Images) NOAA marked an important milestone in numerical weather modeling on November 3 with the implementation of a next-generation rapid-update forecast system by the agency’s National Weather Service (NWS). The new Rapid Refresh Forecast System (RRFS) combines many of the biggest strengths of NOAA’s existing regional models to deliver the most detailed, hourly-updating, short-term forecasts over all of North America, and with longer forecast lead times than other models. RRFS replaces a patchwork of aging regional systems, advancing the evolution of the NOAA weather model system toward a unified global-to-local forecast system . In addition to more traditional forecast products, NOAA Research and NWS scientists integrated two advanced functions into th",
-      "url": "https://www.noaa.gov/news-release/noaa-weather-modeling-hits-key-milestone-with-rapid-refresh-forecast-system-debut",
-      "published": "2026-11-04T20:22:45Z",
-      "source": "NOAA News",
-      "domain": "noaa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "0b954475fa126c3a24ec",
@@ -532,7 +532,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "ec0276ff9db8b85faeeb",
@@ -544,7 +544,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "aef890617c92bb51c7ed",
@@ -556,7 +556,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "26eb1629bcdeba9197ba",
@@ -568,7 +568,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "02294328e30041414a3d",
@@ -580,7 +580,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "e6402c6c05059a349d5c",
@@ -592,7 +592,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "28c35a5e13961a527180",
@@ -604,7 +604,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "39432cd444f57ae6d75e",
@@ -616,7 +616,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "f2f1f7631bd454b7832b",
@@ -628,7 +628,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "9232a67dc9ad671ccdf8",
@@ -640,7 +640,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "669954757d7700cea8ad",
@@ -652,7 +652,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "46c1ab08e955e8499360",
@@ -664,7 +664,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "4ff5730860d70a0de135",
@@ -676,7 +676,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "6366c97bf45de0da5dc9",
@@ -688,7 +688,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "e0087cfed1bbc7187fd0",
@@ -700,7 +700,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "102fa62225750c364e63",
@@ -712,7 +712,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "09f27adf3f776d50b9d3",
@@ -724,7 +724,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "53f1277d13a3fac0ca80",
@@ -736,7 +736,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "f3f4935ba80eca86c991",
@@ -748,7 +748,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "906720de1fad91526eef",
@@ -760,7 +760,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "c867853f82a5999de7ae",
@@ -772,7 +772,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "566f0d795f177f81ec9c",
@@ -784,7 +784,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "f90ffb67626ad173d6fd",
@@ -796,7 +796,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "d3d66043fdcb35f4057d",
@@ -808,7 +808,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "beb09b9d78deff6a3589",
@@ -820,7 +820,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "dda08d1d5e6a04903c8d",
@@ -832,7 +832,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "289f736c35e4a33256e8",
@@ -844,7 +844,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "c5f99680362527299a18",
@@ -856,7 +856,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "aec6e5a5d9b94b027850",
@@ -868,7 +868,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "6083f757f1111b9bf295",
@@ -880,7 +880,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "8cb68c9149f761194381",
@@ -892,7 +892,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     },
     {
       "id": "b84ac5b0f3322f42f753",
@@ -904,7 +904,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-02T14:30:50.362402Z"
+      "checked_at": "2026-12-02T20:13:39.938271Z"
     }
   ]
 }
