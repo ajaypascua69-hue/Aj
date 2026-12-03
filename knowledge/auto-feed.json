@@ -1,11 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:45:14.585076Z",
+  "generated_at": "2026-12-03T08:52:53.854162Z",
   "source_policy": "Allowlisted official RSS/Atom feeds only. Headlines and short feed summaries are unverified leads, not fact-checked knowledge. Matching titles are not proof of a claim.",
   "sources_checked": 5,
   "successful_sources": 5,
   "errors": [],
   "items": [
+    {
+      "id": "4797309e52a27dd0beda",
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "published": "2026-12-03T07:12:31Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-03T08:52:53.854162Z"
+    },
+    {
+      "id": "6bd4258c3f1d36062b75",
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "published": "2026-12-03T05:05:00Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-03T08:52:53.854162Z"
+    },
+    {
+      "id": "01c0135585f92a4d70ad",
+      "title": "America’s First Homestead Claim",
+      "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "published": "2026-12-03T05:01:00Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-03T08:52:53.854162Z"
+    },
     {
       "id": "8f095b40c49aa172b597",
       "title": "NSF statement on advancing the Thirty-Meter Telescope to the Final Design Phase",
@@ -16,7 +52,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "5323b8f21c61a80f45b8",
@@ -28,7 +64,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "ab778a37e810aa4c7005",
@@ -40,7 +76,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "6d58240cd3857a06e3b3",
@@ -52,7 +88,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "24e9133b9f26c35fc372",
@@ -64,7 +100,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "bc2f2083c4e37a0ef114",
@@ -76,7 +112,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "7c09fd363be37a334695",
@@ -88,7 +124,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "6072800a5d97bb38ece1",
@@ -100,7 +136,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "681276e2601d22714075",
@@ -112,7 +148,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "29bef0aa6db8dbb2008b",
@@ -124,31 +160,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
-    },
-    {
-      "id": "55cca4f94ef7368418f0",
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "published": "2026-12-01T17:00:05Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
-    },
-    {
-      "id": "0328b1c878360891d636",
-      "title": "Hubble Spots Sea of Stars",
-      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "published": "2026-12-01T16:13:32Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "d4f8cd0ea780fd43561d",
@@ -160,7 +172,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "2423b10694f5647ab346",
@@ -172,7 +184,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "a33a1b5bc30be12a076b",
@@ -184,19 +196,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
-    },
-    {
-      "id": "34ab8ce9e3727d5c99b3",
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-      "published": "2026-12-01T05:05:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "c7e396a1e52cd12b94bc",
@@ -208,7 +208,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -220,7 +220,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "ce76384f13a6ac276687",
@@ -232,7 +232,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -244,7 +244,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "0e5c5d3fc41f6a6ae49a",
@@ -256,7 +256,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "8e7507ab4c3ad64355cf",
@@ -268,7 +268,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "96ed2904e0cb632e11bb",
@@ -280,7 +280,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -292,7 +292,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "ff97c1423c63cc1be0ac",
@@ -304,7 +304,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "0a7111497f409b3737c9",
@@ -316,7 +316,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "4beffb548d68d2751472",
@@ -328,7 +328,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "8144d7a997f6498a8eb2",
@@ -340,7 +340,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "ac388fb5195bf7cca681",
@@ -352,7 +352,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "e6f3014e9035d24b740b",
@@ -364,7 +364,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "c2750e1c8b7f4ddea3cd",
@@ -376,7 +376,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -388,7 +388,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "9b30d5f80ef64b03f6d8",
@@ -400,7 +400,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -412,7 +412,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "49f8242b18444aa2e63e",
@@ -424,7 +424,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "b60129b13cc01f904732",
@@ -436,7 +436,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "c835860f0f4d775fae78",
@@ -448,7 +448,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -460,7 +460,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "7d4d397db47ca5d20837",
@@ -472,7 +472,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "e054ac863c5793b8c82e",
@@ -484,7 +484,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "a3c6eb5f21fc0a3af995",
@@ -496,7 +496,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "e37a83c0a55715b40297",
@@ -508,7 +508,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "1f8eca6e26a0e683e35c",
@@ -520,7 +520,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "cd7fc286b519aadb3106",
@@ -532,7 +532,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "0b954475fa126c3a24ec",
@@ -544,7 +544,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "ec0276ff9db8b85faeeb",
@@ -556,7 +556,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "aef890617c92bb51c7ed",
@@ -568,7 +568,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "26eb1629bcdeba9197ba",
@@ -580,7 +580,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "02294328e30041414a3d",
@@ -592,7 +592,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "e6402c6c05059a349d5c",
@@ -604,7 +604,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "28c35a5e13961a527180",
@@ -616,7 +616,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "39432cd444f57ae6d75e",
@@ -628,7 +628,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "f2f1f7631bd454b7832b",
@@ -640,7 +640,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "9232a67dc9ad671ccdf8",
@@ -652,7 +652,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "669954757d7700cea8ad",
@@ -664,7 +664,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "46c1ab08e955e8499360",
@@ -676,7 +676,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "6366c97bf45de0da5dc9",
@@ -688,7 +688,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "e0087cfed1bbc7187fd0",
@@ -700,7 +700,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "102fa62225750c364e63",
@@ -712,7 +712,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "09f27adf3f776d50b9d3",
@@ -724,7 +724,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "53f1277d13a3fac0ca80",
@@ -736,7 +736,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "f3f4935ba80eca86c991",
@@ -748,7 +748,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "906720de1fad91526eef",
@@ -760,7 +760,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "c867853f82a5999de7ae",
@@ -772,7 +772,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "566f0d795f177f81ec9c",
@@ -784,7 +784,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "f90ffb67626ad173d6fd",
@@ -796,7 +796,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "d3d66043fdcb35f4057d",
@@ -808,7 +808,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "beb09b9d78deff6a3589",
@@ -820,7 +820,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "dda08d1d5e6a04903c8d",
@@ -832,7 +832,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "289f736c35e4a33256e8",
@@ -844,7 +844,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "c5f99680362527299a18",
@@ -856,7 +856,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "aec6e5a5d9b94b027850",
@@ -868,7 +868,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "6083f757f1111b9bf295",
@@ -880,7 +880,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "8cb68c9149f761194381",
@@ -892,7 +892,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     },
     {
       "id": "b84ac5b0f3322f42f753",
@@ -904,7 +904,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T02:45:14.585076Z"
+      "checked_at": "2026-12-03T08:52:53.854162Z"
     }
   ]
 }
