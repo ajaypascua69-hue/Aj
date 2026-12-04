@@ -1,94 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T13:37:49.584242Z",
+  "generated_at": "2026-12-04T19:25:24.924991Z",
   "source_policy": "Allowlisted official RSS/Atom feeds only. Headlines and short feed summaries are unverified leads, not fact-checked knowledge. Matching titles are not proof of a claim.",
   "sources_checked": 5,
-  "successful_sources": 5,
-  "errors": [],
+  "successful_sources": 3,
+  "errors": [
+    {
+      "source": "NASA News",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "WHO News",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
   "items": [
     {
-      "id": "34db49f13ec843b15264",
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "published": "2026-12-04T05:05:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
+      "id": "1cc6be2e4392bc2e297a",
+      "title": "10 unusual sights captured by NOAA’s GOES-R satellites",
+      "summary": "10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off",
+      "url": "https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext",
+      "published": "2026-12-04T16:21:37Z",
+      "source": "NOAA News",
+      "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
-      "id": "6c126e105d4619b4a172",
-      "title": "Major Storm Soaks Southern California",
-      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "published": "2026-12-04T05:01:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
+      "id": "d01639802d6783b34f92",
+      "title": "As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific",
+      "summary": "As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific Marine heatwaves can drive up strandings of sea lions by disrupting their prey, increasing harmful algal blooms, and driving up strandings and mortality. (Image credit: NOAA Monterey Bay National Marine Sanctuary) Download Image December 4, 2026 Research Ocean & Coasts El Nino, La Nina, ENSO Pacific Ocean forecasts 0 Off",
+      "url": "https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext",
+      "published": "2026-12-04T15:39:00Z",
+      "source": "NOAA News",
+      "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "4eb84a0576d36679d56b",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "published": "2026-12-03T21:14:28Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "9a0415af034ebce79e5b",
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "published": "2026-12-03T19:27:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "614c1add42798a7b6b1b",
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "published": "2026-12-03T18:00:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "e1ab2c6b9991c2fb1f72",
-      "title": "I Am Artemis: Patricia Ortiz",
-      "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
-      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-      "published": "2026-12-03T17:00:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "9f037cce7960db309c54",
-      "title": "Astronaut Installs IROSA",
-      "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
-      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-      "published": "2026-12-03T15:40:36Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "5692d46f08c88da1c079",
@@ -100,7 +49,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "4588ad837963f7452a92",
@@ -112,43 +61,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "387922591b19f1597d8e",
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-      "published": "2026-12-03T07:56:43Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "4797309e52a27dd0beda",
-      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-      "published": "2026-12-03T07:12:31Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "6bd4258c3f1d36062b75",
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-      "published": "2026-12-03T05:05:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "8f095b40c49aa172b597",
@@ -160,7 +73,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "14c92ff63c41cddb0afa",
@@ -172,7 +85,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "bc2f2083c4e37a0ef114",
@@ -184,7 +97,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "7c09fd363be37a334695",
@@ -196,7 +109,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "d4f8cd0ea780fd43561d",
@@ -208,7 +121,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "2423b10694f5647ab346",
@@ -220,7 +133,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "a33a1b5bc30be12a076b",
@@ -232,7 +145,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "c7e396a1e52cd12b94bc",
@@ -244,7 +157,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -256,7 +169,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "ce76384f13a6ac276687",
@@ -268,7 +181,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -280,7 +193,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "0e5c5d3fc41f6a6ae49a",
@@ -292,7 +205,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "8e7507ab4c3ad64355cf",
@@ -304,7 +217,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "96ed2904e0cb632e11bb",
@@ -316,7 +229,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -328,7 +241,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "ff97c1423c63cc1be0ac",
@@ -340,7 +253,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "0a7111497f409b3737c9",
@@ -352,7 +265,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "4beffb548d68d2751472",
@@ -364,7 +277,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "8144d7a997f6498a8eb2",
@@ -376,7 +289,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "ac388fb5195bf7cca681",
@@ -388,7 +301,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "e6f3014e9035d24b740b",
@@ -400,7 +313,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "c2750e1c8b7f4ddea3cd",
@@ -412,7 +325,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -424,7 +337,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "9b30d5f80ef64b03f6d8",
@@ -436,7 +349,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -448,7 +361,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "b60129b13cc01f904732",
@@ -460,7 +373,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "49f8242b18444aa2e63e",
@@ -472,7 +385,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "c835860f0f4d775fae78",
@@ -484,7 +397,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -496,7 +409,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "9190a23522f4c05bdfc3",
@@ -508,7 +421,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "a3c6eb5f21fc0a3af995",
@@ -520,31 +433,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "e37a83c0a55715b40297",
-      "title": "Find out how El Niño will affect your local fisheries",
-      "summary": "Find out how El Niño will affect your local fisheries (Image credit: Dillon Amaya/North Carolina State University) Download Image November 13, 2026 Fisheries climate 0 Off",
-      "url": "https://www.noaa.gov/stories/how-will-el-ni-o-affect-your-local-fisheries-ext",
-      "published": "2026-11-13T16:58:11Z",
-      "source": "NOAA News",
-      "domain": "noaa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "1f8eca6e26a0e683e35c",
-      "title": "NOAA Voices at the 2026 Oral History Association Annual Meeting",
-      "summary": "NOAA Voices at the 2026 Oral History Association Annual Meeting The 60th Annual Oral History Association Meeting will take place October 14–17, 2026, in Portland, Oregon. This year’s theme, “Landscapes of Memory,” explores relationships among place, memory, movement, and changing environmental, political, and cultural landscapes. NOAA Voices Oral Historian and Archivist Molly Graham is serving as a program co-chair, and many NOAA Voices project partners will be among the presenters and attendees. Registration is now open. Learn more, view the program, and register at the OHA Annual Meeting website. Download Image November 10, 2026 EXT link test NOAA Voices News 0 Off",
-      "url": "https://www.noaa.gov/news/noaa-voices-at-2026-oral-history-association-annual-meeting-ext",
-      "published": "2026-11-06T11:59:56Z",
-      "source": "NOAA News",
-      "domain": "noaa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "0b954475fa126c3a24ec",
@@ -556,7 +445,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "ec0276ff9db8b85faeeb",
@@ -568,7 +457,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "aef890617c92bb51c7ed",
@@ -580,7 +469,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "26eb1629bcdeba9197ba",
@@ -592,7 +481,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "02294328e30041414a3d",
@@ -604,19 +493,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "e6402c6c05059a349d5c",
-      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
-      "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package. The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action. Too many countries still lack both the infrastructure to routinely gather health data and the analytical capacity to use these data for effective health actions and emergency response. “Countries must be able to measure progress to make progress,” said WHO Director-General Dr Tedros Adhanom Ghebreyesus. “Particularly during COVID-19, reliable data is the best way to coordinate response efforts and improve health in all areas.” Accurate health data are necessary to understand specific country needs in order to improve health and save lives. Data also helps direct scarce resources to where they are needed most. The SCORE (Survey, Count, Optimize, Review, Enable) Technical Package aims to improve the availability of timely, reliable, validated, and comparable health data. For the first time in a single, ha",
-      "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
-      "published": "2026-10-10T07:49:45Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "28c35a5e13961a527180",
@@ -628,7 +505,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "39432cd444f57ae6d75e",
@@ -640,7 +517,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "f2f1f7631bd454b7832b",
@@ -652,7 +529,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "9232a67dc9ad671ccdf8",
@@ -664,7 +541,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     },
     {
       "id": "669954757d7700cea8ad",
@@ -676,235 +553,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "6366c97bf45de0da5dc9",
-      "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
-      "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey. The survey of 130 countries provides the first global data showing the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding. The survey was published ahead of WHO’s Big Event for Mental Health ̶ a global online advocacy event on 10 October that will bring together world leaders, celebrities, and advocates to call for increased mental health investments in the wake of COVID-19. WHO has previously highlighted the chronic underfunding of mental health: prior to the pandemic, countries were spending less than 2 per cent of their national health budgets on mental health, and struggling to meet their populations’ needs. And the pandemic is increasing demand for mental health services. Bereavement, isolation, loss of income and fear are triggering mental health conditions or exacerbating existing ones. Many people may be facing increased levels of alcohol and drug use, insomnia, and anxiety. Meanwhile, COVID-19 itself can lead to neurol",
-      "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
-      "published": "2020-10-06T16:42:38Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "e0087cfed1bbc7187fd0",
-      "title": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries",
-      "summary": "A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries, catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL) Agreements between the Bill & Melinda Gates Foundation and test manufacturers Abbott and SD Biosensor make available innovative tests priced at a maximum of US$5 for low- and middle-income countries (LMICs) The Global Fund commits an initial US$50 million to enable countries to purchase the new tests, with the first orders expected to be placed this week Expedited market introduction of these tests in multiple LMICs is being supported through the Africa Centres for Disease Control and Prevention (Africa CDC), Unitaid, FIND, CHAI, and their partners This is the latest move from the Access to COVID-19 Tools (ACT) Accelerator to develop, procure and distribute critical new tools to fight the pandemic; new tests are urgently needed to meet the huge unmet needs for testing worldwide A set of agreements to make avail",
-      "url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries",
-      "published": "2020-09-28T18:37:30Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "102fa62225750c364e63",
-      "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
-      "summary": "The Coronavirus disease (COVID-19) is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected. At the same time, the technology we rely on to keep connected and informed is enabling and amplifying an infodemic that continues to undermine the global response and jeopardizes measures to control the pandemic.",
-      "url": "https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation",
-      "published": "2020-09-23T13:51:01Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "09f27adf3f776d50b9d3",
-      "title": "WHO’s three messages for UNGA75",
-      "summary": "As the world comes together at an unprecedented virtual session of the 75th UN General Assembly (UNGA), WHO has three messages to share.",
-      "url": "https://www.who.int/news/item/15-09-2020-who-s-three-messages-for-unga75",
-      "published": "2020-09-15T16:06:51Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "53f1277d13a3fac0ca80",
-      "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-      "summary": "With the number of under-five deaths at an all-time recorded low of 5.2 million in 2019, disruptions in child and maternal health services due to the COVID-19 pandemic are putting millions of additional lives at stake The number of global under-five deaths dropped to its lowest point on record in 2019 – down to 5.2 million from 12.5 million in 1990, according to new mortality estimates released by UNICEF, the World Health Organization (WHO), the Population Division of the United Nations Department of Economic and Social Affairs and the World Bank Group. Since then, however, surveys by UNICEF and WHO reveal that the COVID-19 pandemic has resulted in major disruptions to health services that threaten to undo decades of hard-won progress. “The global community has come too far towards eliminating preventable child deaths to allow the COVID-19 pandemic to stop us in our tracks,” said Henrietta Fore, UNICEF Executive Director. “When children are denied access to health services because the system is overrun, and when women are afraid to give birth at the hospital for fear of infection, they, too, may become casualties of COVID-19. Without urgent investments to re-start disrupted health ",
-      "url": "https://www.who.int/news/item/09-09-2020-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventable-child-deaths-agencies-warn",
-      "published": "2020-09-09T00:01:05Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "f3f4935ba80eca86c991",
-      "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
-      "summary": "WHO to roll out learning and monitoring tools to improve service provision during pandemic The World Health Organization (WHO) today published a first indicative survey on the impact of COVID-19 on health systems based on 105 countries’ reports. Data collected from five regions over the period from March to June 2020 illustrate that almost every country (90%) experienced disruption to its health services, with low- and middle-income countries reporting the greatest difficulties. Most countries reported that many routine and elective services have been suspended, while critical care - such as cancer screening and treatment and HIV therapy – has seen high-risk interruptions in low-income countries. \"The survey shines a light on the cracks in our health systems, but it also serves to inform new strategies to improve healthcare provision during the pandemic and beyond,” said Dr Tedros Adhanom Ghebreyesus, WHO Director-General. \"COVID-19 should be a lesson to all countries that health is not an ‘either-or’ equation. We must better prepare for emergencies but also keep investing in health systems that fully respond to people’s needs throughout the life course.\" Services hit across the bo",
-      "url": "https://www.who.int/news/item/31-08-2020-in-who-global-pulse-survey-90-of-countries-report-disruptions-to-essential-health-services-since-covid-19-pandemic",
-      "published": "2020-08-31T10:00:25Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "906720de1fad91526eef",
-      "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
-      "summary": "Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going with additional producers not currently receiving research and development (R&D) funding through COVAX – giving COVAX the largest and most diverse COVID-19 vaccine portfolio in the world 80 potentially self-financing countries have submitted non-binding expressions of interest to the Gavi-coordinated COVAX Facility, joining 92 low- and middle-income economies that are eligible to be supported by the COVAX Advance Market Commitment (AMC) Goal of bringing the pandemic under control via equitable access to COVID-19 vaccines needs urgent, broadscale commitment and investment from countries 172 economies are now engaged in discussions to potentially participate in COVAX, a global initiative aimed at working with vaccine manufacturers to provide countries worldwide equitable access to safe and effective vaccines, once they are licensed and approved. COVAX currently has the world’s largest and most diverse COVID-19 vaccine portfolio - including nine candidate vaccines, with a further nine under evaluation and conversations underwa",
-      "url": "https://www.who.int/news/item/24-08-2020-172-countries-and-multiple-candidate-vaccines-engaged-in-covid-19-vaccine-global-access-facility",
-      "published": "2020-08-24T16:44:16Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "c867853f82a5999de7ae",
-      "title": "Global polio eradication initiative applauds WHO African region for wild polio-free certification",
-      "summary": "Today, the Africa Regional Certification Commission certified the WHO African Region as wild polio-free after four years without a case. With this historic milestone, five of the six WHO regions – representing over 90% of the world’s population – are now free of the wild poliovirus, moving the world closer to achieving global polio eradication. Only two countries worldwide continue to see wild poliovirus transmission: Pakistan and Afghanistan. The Global Polio Eradication Initiative (GPEI) congratulates the national governments of the 47 countries in the WHO African Region for today’s achievement. “Ending wild polio virus in Africa is one of the greatest public health achievements of our time and provides powerful inspiration for all of us to finish the job of eradicating polio globally,” said WHO Director-General Dr Tedros Adhanom Ghebreyesus. “I thank and congratulate the governments, health workers, community volunteers, traditional and religious leaders and parents across the region who have worked together to kick wild polio out of Africa.” Strong leadership and innovation were instrumental in stopping the wild poliovirus in the region. Countries successfully coordinated their",
-      "url": "https://www.who.int/news/item/25-08-2020-global-polio-eradication-initiative-applauds-who-african-region-for-wild-polio-free-certification",
-      "published": "2020-08-24T12:56:01Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "566f0d795f177f81ec9c",
-      "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
-      "summary": "Amid a global pandemic, unprecedented needs and growing insecurity, aid workers and health-care responders are staying and delivering to the world’s most vulnerable people. Last year was the most violent on record for humanitarians, with 483 attacked, 125 killed, 234 wounded and 124 kidnapped. The UN condemns all attacks on humanitarians. OCHA and partners present the inspiring stories of humanitarian #RealLifeHeroes who are stepping up to meet the challenges. Today, World Humanitarian Day, the world honours all humanitarians – many working in their own communities – who are going to extraordinary lengths in extraordinary times to help women, men and children whose lives are upended by crises and the global COVID-19 pandemic. The dedication, perseverance and self-sacrifice of these real-life heroes represent the best of humanity as they respond to the COVID-19 crisis and the massive increase in humanitarian needs it has triggered. First responders are often people in need themselves — refugees, members of civil-society organizations and local health workers. They bring food, shelter, health care, protection and hope to others amid conflict, displacement, disaster and disease. But h",
-      "url": "https://www.who.int/news/item/19-08-2020-world-humanitarian-day-2020-a-tribute-to-aid-workers-on-the-front-lines",
-      "published": "2020-08-19T07:55:05Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "f90ffb67626ad173d6fd",
-      "title": "Plane carrying WHO trauma and surgical supplies arrives in Beirut, Lebanon",
-      "summary": "A plane carrying 20 tonnes of WHO health supplies has landed in Beirut, Lebanon, to support the treatment of patients injured by the massive blast that occurred in the city on 4 August. The supplies will cover 1000 trauma interventions and 1000 surgical interventions for people suffering from injuries and burns resulting from the blast. The shipment was airlifted from WHO’s logistics hub in Dubai earlier this afternoon using a plane donated by the Government of the United Arab Emirates, a key WHO partner in health emergency response. “Our hearts and prayers are with all those affected by this tragic event as we continue our mission to serve all people in Lebanon with life-saving and essential health care services. We are working closely with national health authorities, health partners and hospitals treating the wounded to identify additional needs and ensure immediate support,” said WHO Representative in Lebanon Dr Iman Shankiti. As a result of the blast, 3 hospitals in Beirut are now non-functional and 2 hospitals are partially damaged, leaving a critical gap in hospital bed capacity. Injured patients are being transferred to hospitals across the country, as far as south Saida an",
-      "url": "https://www.who.int/news/item/05-08-2020-plane-carrying-who-trauma-and-surgical-supplies-arrives-in-beirut-lebanon",
-      "published": "2020-08-07T14:38:20Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "d3d66043fdcb35f4057d",
-      "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
-      "summary": "The Emergency Committee on COVID-19, convened by the WHO Director-General under the International Health Regulations (2005) (IHR), held its fourth meeting on 31 July. In its statement following the meeting, published today, it expressed “appreciation for WHO and partners’ COVID-19 pandemic response efforts, and highlighted the anticipated lengthy duration of this COVID-19 pandemic, noting the importance of sustained community, national, regional, and global response efforts.” After a full discussion and review of the evidence, the Committee unanimously agreed that the outbreak still constitutes a public health emergency of international concern (PHEIC) and offered this advice to Dr Tedros Adhanom Ghebreyesus, WHO Director-General. Dr Tedros accepted the advice of the Committee and confirmed that the outbreak of COVID-19 continues to constitute a PHEIC. The Director-General declared a PHEIC—WHO’s highest level of alarm under IHR—on 30 January at a time when there were fewer than 100 cases and no deaths outside China. He issued the Committee’s advice to States Parties as Temporary Recommendations under the IHR. “ The pandemic is a once-in-a-century health crisis, the effects of which",
-      "url": "https://www.who.int/news/item/01-08-2020-covid-19-emergency-committee-highlights-need-for-response-efforts-over-long-term",
-      "published": "2020-08-01T14:47:25Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "beb09b9d78deff6a3589",
-      "title": "WHO statement on heated tobacco products and the US FDA decision regarding IQOS",
-      "summary": "WHO takes this opportunity to remind Member States that are Parties to the WHO Framework Convention of Tobacco Control (FCTC) of their obl i gations under the Convention. Heated tobacco products are tobacco products, meaning that the WHO FCTC fully applies to these products. (Decision FCTC/COP8(22)) Specifically, Article 13.4(a) obliges Parties, to prohibit \"all forms of tobacco advertising, promotion and sponsorship that promote a tobacco product by any means that are false, misleading or deceptive or likely to create an erroneous impression about its characteristics, health effects, hazards or emissions.\" WHO reiterates that reducing exposure to harmful chemicals in Heated Tobacco Products (HTPs) does not render them harmless, nor does it translate to reduced risk to human health. Indeed, some toxins are present at higher levels in HTP aerosols than in conventional c i garette smoke, and there are some additional toxins present in HTP aerosols that are not present in conventional c i garette smoke. The health implications of exposure to these are unknown. On 7 July 2020, the US FDA authorized the marketing of a heated tobacco product, the IQOS Tobacco Heating System, under the Fe",
-      "url": "https://www.who.int/news/item/27-07-2020-who-statement-on-heated-tobacco-products-and-the-us-fda-decision-regarding-iqos",
-      "published": "2020-07-27T11:57:34Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "dda08d1d5e6a04903c8d",
-      "title": "World Hepatitis Day: fast-tracking the elimination of hepatitis B among mothers and children",
-      "summary": "On World Hepatitis Day 2020, WHO is calling for united and stepped-up action to prevent mother-to-child transmission of hepatitis B (HBV), a preventable viral infection that attacks the liver and claims the lives of nearly 900 000 people each year.",
-      "url": "https://www.who.int/news/item/27-07-2020-world-hepatitis-day-fast-tracking-the-elimination-of-hepatitis-b-among-mothers-and-children",
-      "published": "2020-07-27T09:59:42Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "289f736c35e4a33256e8",
-      "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
-      "summary": "Launching today, the COVID-19 Law Lab initiative gathers and shares legal documents from over 190 countries across the world to help states establish and implement strong legal frameworks to manage the pandemic. The goal is to ensure that laws protect the health and wellbeing of individuals and communities and that they adhere to international human rights standards. The new Lab (at www.COVIDLawLab.org ) is a joint project of United Nations Development Programme (UNDP), the World Health Organization (WHO), the Joint United Nations Programme on HIV/AIDS (UNAIDS) and the O’Neill Institute for National and Global Health Law at Georgetown University. Well-designed laws can help build strong health systems; evaluate and approve safe and effective drugs and vaccines; and enforce actions to create healthier and safer public spaces and workplaces. Critically, they are key to effective implementation of the WHO International Health Regulations: surveillance; infection prevention and control; management of travel and trade; and implementation of measures to maintain essential health services. “Laws and policies that are grounded in science, evidence and human rights can enable people to acce",
-      "url": "https://www.who.int/news/item/22-07-2020-new-covid-19-law-lab-to-provide-vital-legal-information-and-support-for-the-global-covid-19-response",
-      "published": "2020-07-22T14:01:26Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "c5f99680362527299a18",
-      "title": "WHO Director-General pays tribute to Spain’s sacrifices and leadership to confront COVID-19",
-      "summary": "World Health Organization Director-General Dr Tedros Adhanom Ghebreyesus today joined the leadership of Spain, paying homage to those who have lost their lives in the country due to COVID-19, saluting the heroic efforts of heath workers and praising the government’s resolute and robust response to reverse the virus’s transmission. “It is with great respect that I join the King of Spain, the Prime Minister and the entire government of the country to pay tribute to the people who have fallen victim to COVID-19,” said Dr Tedros. “I extend my deepest condolences to the families of all people who have lost their lives due to this virus in Spain, and around the world.” At one point, Spain was among the countries impacted most by COVID-19. At the outbreak’s peak, close to 10 000 new cases were reported in a single day in Spain. Since then, intensive efforts, led by robust surveillance, testing, contact tracing, treatment and isolation, have managed to suppress transmission. Dr Tedros said this shift was due to the leadership shown by Spain and the strong resolve shown by the Spanish public to adhere to strict restrictions, including lockdowns, physical distancing and other critical measur",
-      "url": "https://www.who.int/news/item/16-07-2020-who-director-general-pays-tribute-to-spain-s-sacrifices-and-leadership-to-confront-covid-19",
-      "published": "2020-07-16T11:36:26Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "aec6e5a5d9b94b027850",
-      "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
-      "summary": "Seventy-five countries submit expressions of interest to COVAX Facility, joining up to 90 further countries which could be supported by the COVAX Advance Market Commitment (AMC) The COVAX Facility, and the AMC within it, is designed to guarantee rapid, fair and equitable access to COVID-19 vaccines for every country in the world, rich and poor, to make rapid progress towards slowing the pandemic Interest from governments representing more than 60% of the world’s population offers ‘tremendous vote of confidence’ in the effort to ensure truly global access to COVID-19 vaccines, once developed Geneva/London, 15 July 2020 – Seventy-five countries have submitted expressions of interest to protect their populations and those of other nations through joining the COVAX Facility, a mechanism designed to guarantee rapid, fair and equitable access to COVID-19 vaccines worldwide. The 75 countries, which would finance the vaccines from their own public finance budgets, partner with up to 90 lower-income countries that could be supported through voluntary donations to Gavi’s COVAX Advance Market Commitment (AMC). Together, this group of up to 165 countries represents more than 60% of the world’s",
-      "url": "https://www.who.int/news/item/15-07-2020-more-than-150-countries-engaged-in-covid-19-vaccine-global-access-facility",
-      "published": "2020-07-15T14:39:21Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "6083f757f1111b9bf295",
-      "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
-      "summary": "WHO and UNICEF call for immediate efforts to vaccinate all children as new data shows that, before the COVID-19 pandemic, vaccine coverage stalled at 85 per cent for nearly a decade, with 14 million unvaccinated infants yearly",
-      "url": "https://www.who.int/news/item/15-07-2020-who-and-unicef-warn-of-a-decline-in-vaccinations-during-covid-19",
-      "published": "2020-07-15T12:00:12Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "8cb68c9149f761194381",
-      "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
-      "summary": "Rome – More people are going hungry, an annual study by the United Nations has found. Tens of millions have joined the ranks of the chronically undernourished over the past five years, and countries around the world continue to struggle with multiple forms of malnutrition. The latest edition of the State of Food Security and Nutrition in the World, published today, estimates that almost 690 million people went hungry in 2019 – up by 10 million from 2018, and by nearly 60 million in five years. High costs and low affordability also mean billions cannot eat healthily or nutritiously. The hungry are most numerous in Asia but expanding fastest in Africa. Across the planet, the report forecasts, the COVID-19 pandemic could tip over 130 million more people into chronic hunger by the end of 2020. (Flare-ups of acute hunger in the pandemic context may see this number escalate further at times.) The State of Food Security and Nutrition in the World is the most authoritative global study tracking progress towards ending hunger and malnutrition. It is produced jointly by the Food and Agriculture Organization of the United Nations (FAO), the International Fund for Agriculture (IFAD), the Unite",
-      "url": "https://www.who.int/news/item/13-07-2020-as-more-go-hungry-and-malnutrition-persists-achieving-zero-hunger-by-2030-in-doubt-un-report-warns",
-      "published": "2020-07-13T14:00:59Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
-    },
-    {
-      "id": "b84ac5b0f3322f42f753",
-      "title": "Independent evaluation of global COVID-19 response announced",
-      "summary": "PWHO Director-General today announced the initiation of the Independent Panel for Pandemic Preparedness and Response (IPPPR) to evaluate the world’s response to the COVID-19 pandemic. In remarks to WHO Member States, Director-General Tedros Adhanom Ghebreyesus said the Panel will be co-chaired by former Prime Minister of New Zealand Helen Clark and former President of Liberia Ellen Johnson Sirleaf. Prime Minister Clark went to on lead the United Nations Development Programme and President Sirleaf is a recipient of the Nobel Peace Prize. Operating independently, they will choose other Panel members as well as members of an independent secretariat to provide support. “Prime Minister Clark and President Sirleaf were selected through a process of broad consultation with Member States and world experts. I cannot imagine two more strong-minded, independent leaders to help guide us through this critical learning process.” said Dr. Tedros in his speech. At the historic 73rd World Health Assembly in May, Member States adopted a landmark resolution that called on WHO to initiate an independent and comprehensive evaluation of the lessons learned from the international health response to COVID",
-      "url": "https://www.who.int/news/item/09-07-2020-independent-evaluation-of-global-covid-19-response-announced",
-      "published": "2020-07-09T13:40:54Z",
-      "source": "WHO News",
-      "domain": "who.int",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-04T13:37:49.584242Z"
+      "checked_at": "2026-12-04T19:25:24.924991Z"
     }
   ]
 }
