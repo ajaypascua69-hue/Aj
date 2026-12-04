@@ -1,11 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T20:14:12.467483Z",
+  "generated_at": "2026-12-04T02:36:55.669034Z",
   "source_policy": "Allowlisted official RSS/Atom feeds only. Headlines and short feed summaries are unverified leads, not fact-checked knowledge. Matching titles are not proof of a claim.",
   "sources_checked": 5,
   "successful_sources": 5,
   "errors": [],
   "items": [
+    {
+      "id": "4eb84a0576d36679d56b",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "published": "2026-12-03T21:14:28Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-04T02:36:55.669034Z"
+    },
     {
       "id": "9a0415af034ebce79e5b",
       "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
@@ -16,7 +28,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "614c1add42798a7b6b1b",
@@ -28,7 +40,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "e1ab2c6b9991c2fb1f72",
@@ -40,7 +52,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "9f037cce7960db309c54",
@@ -52,7 +64,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "5692d46f08c88da1c079",
@@ -64,7 +76,19 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
+    },
+    {
+      "id": "4588ad837963f7452a92",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability managemen",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "published": "2026-12-03T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "387922591b19f1597d8e",
@@ -76,7 +100,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "4797309e52a27dd0beda",
@@ -88,7 +112,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "6bd4258c3f1d36062b75",
@@ -100,7 +124,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "01c0135585f92a4d70ad",
@@ -112,7 +136,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "8f095b40c49aa172b597",
@@ -124,7 +148,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "14c92ff63c41cddb0afa",
@@ -136,7 +160,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "5323b8f21c61a80f45b8",
@@ -148,19 +172,7 @@
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
-    },
-    {
-      "id": "ab778a37e810aa4c7005",
-      "title": "Approach Above Africa",
-      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
-      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
-      "published": "2026-12-02T18:18:09Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "bc2f2083c4e37a0ef114",
@@ -172,7 +184,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "7c09fd363be37a334695",
@@ -184,7 +196,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "d4f8cd0ea780fd43561d",
@@ -196,7 +208,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "2423b10694f5647ab346",
@@ -208,7 +220,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "a33a1b5bc30be12a076b",
@@ -220,7 +232,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "c7e396a1e52cd12b94bc",
@@ -232,7 +244,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -244,7 +256,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "ce76384f13a6ac276687",
@@ -256,7 +268,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -268,7 +280,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "0e5c5d3fc41f6a6ae49a",
@@ -280,7 +292,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "8e7507ab4c3ad64355cf",
@@ -292,7 +304,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "96ed2904e0cb632e11bb",
@@ -304,7 +316,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -316,7 +328,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "ff97c1423c63cc1be0ac",
@@ -328,7 +340,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "0a7111497f409b3737c9",
@@ -340,7 +352,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "4beffb548d68d2751472",
@@ -352,7 +364,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "8144d7a997f6498a8eb2",
@@ -364,7 +376,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "ac388fb5195bf7cca681",
@@ -376,7 +388,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "e6f3014e9035d24b740b",
@@ -388,7 +400,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "c2750e1c8b7f4ddea3cd",
@@ -400,7 +412,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -412,7 +424,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "9b30d5f80ef64b03f6d8",
@@ -424,7 +436,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -436,19 +448,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
-    },
-    {
-      "id": "49f8242b18444aa2e63e",
-      "title": "Elecbrakes EB2, VM1, ELBC2000",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of Elecbrakes EB2, VM1, ELBC2000 are affected: EB2 <=3.0.4.2.0 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) ELBC2000 vers:all/* (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) VM1 <1.3.4.2.1 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) CVSS Vendor Equipment v3 9.6 Elecbrakes EB2 3 Vulnerabilities Exposed Dangerous Method or Function, Authentication Bypass by Capture-replay, Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Transportation Systems Countries/Areas Deployed: Australia, New Zealand Company Headquarters Location: Australia Vulnerabilities Expand All + CVE-2026-124281 The affected product uses an unprotected firmware-update channel, which may allow for unauthorized firmware modification. Read More 3 Affected Products Elecbrakes EB2 <=3.0.4.2.0 Product Status: known_affected Remediations Vendor fix Elecbrakes has released updated firmware (EB2 3.0.4",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-      "published": "2026-11-19T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "b60129b13cc01f904732",
@@ -460,7 +460,19 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
+    },
+    {
+      "id": "49f8242b18444aa2e63e",
+      "title": "Elecbrakes EB2, VM1, ELBC2000",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of Elecbrakes EB2, VM1, ELBC2000 are affected: EB2 <=3.0.4.2.0 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) ELBC2000 vers:all/* (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) VM1 <1.3.4.2.1 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) CVSS Vendor Equipment v3 9.6 Elecbrakes EB2 3 Vulnerabilities Exposed Dangerous Method or Function, Authentication Bypass by Capture-replay, Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Transportation Systems Countries/Areas Deployed: Australia, New Zealand Company Headquarters Location: Australia Vulnerabilities Expand All + CVE-2026-124281 The affected product uses an unprotected firmware-update channel, which may allow for unauthorized firmware modification. Read More 3 Affected Products Elecbrakes EB2 <=3.0.4.2.0 Product Status: known_affected Remediations Vendor fix Elecbrakes has released updated firmware (EB2 3.0.4",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+      "published": "2026-11-19T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "c835860f0f4d775fae78",
@@ -472,7 +484,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -484,31 +496,19 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
-      "id": "7d4d397db47ca5d20837",
-      "title": "Siemens SIMATIC WinCC",
-      "summary": "View CSAF Summary Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC WinCC are affected: SIMATIC WinCC V7.5 vers:all/* (CVE-2026-59082) SIMATIC WinCC V8.0 vers:all/* (CVE-2026-59082) SIMATIC WinCC V8.1 vers:all/* (CVE-2026-59082) CVSS Vendor Equipment v3 7.8 Siemens SIMATIC WinCC V7.5 1 Vulnerability Insufficient UI Warning of Dangerous Operations Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-59082 Affected devices implicitly execute active content when opening files. This could allow an attacker to make the user execute arbitrary code on the device. Read More 3 Affected Products SIMATIC WinCC V7.5 Product Status: known_affected Remediations Mitigation The affected product may be operated only by personnel qualified for the specific task in accordance wi",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+      "id": "9190a23522f4c05bdfc3",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information The following versions of Siemens RUGGEDCOM APE1808 are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-106175) CVSS Vendor Equipment v3 2.3 Siemens RUGGEDCOM APE1808 1 Vulnerability Double Free Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-106175 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Read More 1 Affected Product RUGGEDCOM APE1808 with Fortinet NGFW Product Status: known_affected Remediations Vendor fix Update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information Additional Metrics Relevant CWE: CWE-415 Double Free CV",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
       "published": "2026-11-17T12:00:00Z",
       "source": "CISA Cybersecurity Advisories",
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
-    },
-    {
-      "id": "e054ac863c5793b8c82e",
-      "title": "Dorsett Controls InfoScan",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan <=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298) CVSS Vendor Equipment v3 8.1 Dorsett Controls InfoScan 5 Vulnerabilities Improper Certificate Validation, Exposure of Sensitive System Information to an Unauthorized Control Sphere, Use of Hard-coded Cryptographic Key, Missing Authentication for Critical Function, Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117659 The InfoScan Electron desktop client improperly handles TLS certificate errors by accepting certificates without validating their trustworthiness. The client also configures Electron with nodeIntegration enabled, contextIsolatio",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "published": "2026-11-17T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "a3c6eb5f21fc0a3af995",
@@ -520,7 +520,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "e37a83c0a55715b40297",
@@ -532,7 +532,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "1f8eca6e26a0e683e35c",
@@ -544,7 +544,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "0b954475fa126c3a24ec",
@@ -556,7 +556,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "ec0276ff9db8b85faeeb",
@@ -568,7 +568,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "aef890617c92bb51c7ed",
@@ -580,7 +580,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "26eb1629bcdeba9197ba",
@@ -592,7 +592,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "02294328e30041414a3d",
@@ -604,7 +604,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "e6402c6c05059a349d5c",
@@ -616,7 +616,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "28c35a5e13961a527180",
@@ -628,7 +628,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "39432cd444f57ae6d75e",
@@ -640,7 +640,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "f2f1f7631bd454b7832b",
@@ -652,7 +652,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "9232a67dc9ad671ccdf8",
@@ -664,7 +664,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "669954757d7700cea8ad",
@@ -676,7 +676,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "6366c97bf45de0da5dc9",
@@ -688,7 +688,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "e0087cfed1bbc7187fd0",
@@ -700,7 +700,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "102fa62225750c364e63",
@@ -712,7 +712,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "09f27adf3f776d50b9d3",
@@ -724,7 +724,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "53f1277d13a3fac0ca80",
@@ -736,7 +736,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "f3f4935ba80eca86c991",
@@ -748,7 +748,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "906720de1fad91526eef",
@@ -760,7 +760,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "c867853f82a5999de7ae",
@@ -772,7 +772,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "566f0d795f177f81ec9c",
@@ -784,7 +784,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "f90ffb67626ad173d6fd",
@@ -796,7 +796,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "d3d66043fdcb35f4057d",
@@ -808,7 +808,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "beb09b9d78deff6a3589",
@@ -820,7 +820,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "dda08d1d5e6a04903c8d",
@@ -832,7 +832,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "289f736c35e4a33256e8",
@@ -844,7 +844,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "c5f99680362527299a18",
@@ -856,7 +856,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "aec6e5a5d9b94b027850",
@@ -868,7 +868,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "6083f757f1111b9bf295",
@@ -880,7 +880,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "8cb68c9149f761194381",
@@ -892,7 +892,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     },
     {
       "id": "b84ac5b0f3322f42f753",
@@ -904,7 +904,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-03T20:14:12.467483Z"
+      "checked_at": "2026-12-04T02:36:55.669034Z"
     }
   ]
 }
