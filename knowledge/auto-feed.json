@@ -1,46 +1,142 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:42:53.692575Z",
+  "generated_at": "2026-12-08T10:58:19.131774Z",
   "source_policy": "Allowlisted official RSS/Atom feeds only. Headlines and short feed summaries are unverified leads, not fact-checked knowledge. Matching titles are not proof of a claim.",
   "sources_checked": 5,
   "successful_sources": 5,
   "errors": [],
   "items": [
     {
-      "id": "ad80d0758a217fb54b43",
-      "title": "Satellites in the Thermosphere",
-      "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
-      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-      "published": "2026-12-07T17:00:00Z",
+      "id": "799d620c95a30af43317",
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "published": "2026-12-08T08:16:43Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
-      "id": "fbf659651f12fd105582",
-      "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-      "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
-      "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
-      "published": "2026-12-07T17:00:00Z",
+      "id": "233d9a6e75555753844e",
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
+      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "published": "2026-12-07T23:12:16Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
-      "id": "052414913f73e0567ae7",
-      "title": "NASA Heliophysics Prize",
-      "summary": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: December 7, 2026 Submission Open Date: January 19, 2027 Submission Deadline: March 5, 2027 For more information […]",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
-      "published": "2026-12-07T15:19:57Z",
+      "id": "eeaa9f0899b6fd9c8c3b",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "published": "2026-12-07T20:37:09Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "8bd12a04b951cf6863bf",
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "published": "2026-12-07T20:36:30Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "636d6900907cc247bb7c",
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "published": "2026-12-07T20:36:13Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "50b65aab7513669be2d9",
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "published": "2026-12-07T20:34:40Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "5ba6e562a1e0625e5432",
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "published": "2026-12-07T20:32:40Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "27aca3af408b2f8e885e",
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+      "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "published": "2026-12-07T20:31:28Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "b58c5b36328514af50e1",
+      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "published": "2026-12-07T20:31:11Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "910f7cc5628ac616d928",
+      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+      "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+      "published": "2026-12-07T20:30:27Z",
+      "source": "NASA News",
+      "domain": "nasa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
+    },
+    {
+      "id": "e6085cb28f31c05237ad",
+      "title": "NSF announces inaugural X-Labs selections focused on advancing scientific instrumentation",
+      "summary": "The U.S. National Science Foundation announced its intention to select seven teams to receive NSF X-Labs Phase 0 awards in the Scientific Instrumentation for Sensing and Imaging topic, the first of five 2026–2027 topics for this initiative. The…",
+      "url": "https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing",
+      "published": "2026-12-07T18:32:53Z",
+      "source": "National Science Foundation News",
+      "domain": "nsf.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "5601fa96675c879ecf63",
@@ -52,67 +148,19 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
-      "id": "48e1d5192491b6aa3a0e",
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
-      "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-      "published": "2026-12-07T05:05:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
+      "id": "4588ad837963f7452a92",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA e",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "published": "2026-12-07T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "c1f0bdc35cc357d23258",
-      "title": "A Greener Anatahan",
-      "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "published": "2026-12-07T05:00:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "ef97f567432776189ff8",
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "published": "2026-12-06T05:05:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "5111573b476ef8c0ae9d",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/",
-      "published": "2026-12-05T05:05:00Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "2ac5ea493268a2ff978d",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "published": "2026-12-05T00:20:06Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "3ae4c4d02ee51a8f3fc2",
@@ -124,19 +172,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "c6608591c38bc844c860",
-      "title": "Artemis III Crew Inspects Orion",
-      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "published": "2026-12-04T17:19:39Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "1cc6be2e4392bc2e297a",
@@ -148,7 +184,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "d01639802d6783b34f92",
@@ -160,19 +196,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "375766f8a1416f782941",
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "published": "2026-12-04T15:22:27Z",
-      "source": "NASA News",
-      "domain": "nasa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -184,7 +208,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "5692d46f08c88da1c079",
@@ -196,7 +220,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "4588ad837963f7452a92",
@@ -208,7 +232,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "8f095b40c49aa172b597",
@@ -220,7 +244,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "14c92ff63c41cddb0afa",
@@ -232,7 +256,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "bc2f2083c4e37a0ef114",
@@ -244,7 +268,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "7c09fd363be37a334695",
@@ -256,7 +280,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "d4f8cd0ea780fd43561d",
@@ -268,7 +292,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "2423b10694f5647ab346",
@@ -280,7 +304,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "a33a1b5bc30be12a076b",
@@ -292,7 +316,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "c7e396a1e52cd12b94bc",
@@ -304,7 +328,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -316,7 +340,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "ce76384f13a6ac276687",
@@ -328,7 +352,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -340,7 +364,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "0e5c5d3fc41f6a6ae49a",
@@ -352,7 +376,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "8e7507ab4c3ad64355cf",
@@ -364,7 +388,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "96ed2904e0cb632e11bb",
@@ -376,7 +400,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -388,7 +412,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "ff97c1423c63cc1be0ac",
@@ -400,7 +424,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "0a7111497f409b3737c9",
@@ -412,7 +436,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "4beffb548d68d2751472",
@@ -424,7 +448,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "8144d7a997f6498a8eb2",
@@ -436,7 +460,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "ac388fb5195bf7cca681",
@@ -448,7 +472,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "e6f3014e9035d24b740b",
@@ -460,7 +484,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "c2750e1c8b7f4ddea3cd",
@@ -472,7 +496,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -484,7 +508,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "9b30d5f80ef64b03f6d8",
@@ -496,7 +520,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "affd612b50cbdaed13ed",
@@ -508,7 +532,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "c835860f0f4d775fae78",
@@ -520,7 +544,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "49f8242b18444aa2e63e",
@@ -532,7 +556,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "b60129b13cc01f904732",
@@ -544,19 +568,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "affd612b50cbdaed13ed",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2024-10441 Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability CVE-2026-40217 BerriAI LiteLLM Unprotected Alternate Channel Vulnerability CVE-2026-90436 Apache Axis Unsafe Reflection Vulnerability CVE-2026-90817 Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabi",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "published": "2026-11-18T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "0b954475fa126c3a24ec",
@@ -568,7 +580,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "ec0276ff9db8b85faeeb",
@@ -580,7 +592,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "aef890617c92bb51c7ed",
@@ -592,7 +604,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "26eb1629bcdeba9197ba",
@@ -604,7 +616,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "02294328e30041414a3d",
@@ -616,7 +628,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "e6402c6c05059a349d5c",
@@ -628,7 +640,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "28c35a5e13961a527180",
@@ -640,7 +652,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "39432cd444f57ae6d75e",
@@ -652,7 +664,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "f2f1f7631bd454b7832b",
@@ -664,19 +676,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
-    },
-    {
-      "id": "9232a67dc9ad671ccdf8",
-      "title": "Podcast: New quantum-enabled materials",
-      "summary": "NSF-supported researcher Morteza Kayyalha discusses his work developing quantum-enabled materials and devices...",
-      "url": "https://www.nsf.gov/news/podcast-new-quantum-enabled-materials",
-      "published": "2026-09-30T16:11:09Z",
-      "source": "National Science Foundation News",
-      "domain": "nsf.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "6366c97bf45de0da5dc9",
@@ -688,7 +688,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "e0087cfed1bbc7187fd0",
@@ -700,7 +700,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "102fa62225750c364e63",
@@ -712,7 +712,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "09f27adf3f776d50b9d3",
@@ -724,7 +724,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "53f1277d13a3fac0ca80",
@@ -736,7 +736,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "f3f4935ba80eca86c991",
@@ -748,7 +748,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "906720de1fad91526eef",
@@ -760,7 +760,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "c867853f82a5999de7ae",
@@ -772,7 +772,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "566f0d795f177f81ec9c",
@@ -784,7 +784,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "f90ffb67626ad173d6fd",
@@ -796,7 +796,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "d3d66043fdcb35f4057d",
@@ -808,7 +808,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "beb09b9d78deff6a3589",
@@ -820,7 +820,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "dda08d1d5e6a04903c8d",
@@ -832,7 +832,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "289f736c35e4a33256e8",
@@ -844,7 +844,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "c5f99680362527299a18",
@@ -856,7 +856,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "aec6e5a5d9b94b027850",
@@ -868,7 +868,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "6083f757f1111b9bf295",
@@ -880,7 +880,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "8cb68c9149f761194381",
@@ -892,7 +892,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     },
     {
       "id": "b84ac5b0f3322f42f753",
@@ -904,7 +904,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-07T19:42:53.692575Z"
+      "checked_at": "2026-12-08T10:58:19.131774Z"
     }
   ]
 }
