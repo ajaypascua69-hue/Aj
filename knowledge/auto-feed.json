@@ -1,130 +1,250 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T10:58:19.131774Z",
+  "generated_at": "2026-12-08T23:35:45.030421Z",
   "source_policy": "Allowlisted official RSS/Atom feeds only. Headlines and short feed summaries are unverified leads, not fact-checked knowledge. Matching titles are not proof of a claim.",
   "sources_checked": 5,
   "successful_sources": 5,
   "errors": [],
   "items": [
     {
-      "id": "799d620c95a30af43317",
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-      "published": "2026-12-08T08:16:43Z",
+      "id": "fa01821890b6b99f28f6",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "published": "2026-12-08T22:09:10Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "233d9a6e75555753844e",
-      "title": "NASA’s Roman Space Telescope First Images Revealed",
-      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
-      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-      "published": "2026-12-07T23:12:16Z",
+      "id": "9aef25a6ce3796e238a3",
+      "title": "December 2026 Satellite Puzzler",
+      "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "published": "2026-12-08T22:08:54Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "eeaa9f0899b6fd9c8c3b",
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "published": "2026-12-07T20:37:09Z",
+      "id": "97d4d743cd6424978907",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "published": "2026-12-08T21:00:31Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "8bd12a04b951cf6863bf",
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "published": "2026-12-07T20:36:30Z",
+      "id": "594062d7f82697564ce4",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "published": "2026-12-08T18:04:11Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "636d6900907cc247bb7c",
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "published": "2026-12-07T20:36:13Z",
+      "id": "f092ad85d007bcc8d2c8",
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "published": "2026-12-08T18:00:51Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "50b65aab7513669be2d9",
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "published": "2026-12-07T20:34:40Z",
+      "id": "3d4f19503a4a6fc6aa31",
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "published": "2026-12-08T17:50:34Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "5ba6e562a1e0625e5432",
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-      "published": "2026-12-07T20:32:40Z",
+      "id": "e376da58a7d77c3ff325",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "published": "2026-12-08T17:49:50Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "27aca3af408b2f8e885e",
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-      "published": "2026-12-07T20:31:28Z",
+      "id": "dc9e26f99f17faf5179a",
+      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
+      "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+      "published": "2026-12-08T17:49:08Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "b58c5b36328514af50e1",
-      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-      "published": "2026-12-07T20:31:11Z",
+      "id": "f3c448ad3572ed852b57",
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
+      "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+      "published": "2026-12-08T17:48:26Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
-      "id": "910f7cc5628ac616d928",
-      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-      "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-      "published": "2026-12-07T20:30:27Z",
+      "id": "c7604cc161c54d72905f",
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+      "published": "2026-12-08T17:47:41Z",
       "source": "NASA News",
       "domain": "nasa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "c0102b29327d0c733241",
+      "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+      "summary": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly...",
+      "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+      "published": "2026-12-08T16:00:06Z",
+      "source": "National Science Foundation News",
+      "domain": "nsf.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "8ae5e5d5923fcd34a663",
+      "title": "Siemens Mendix OIDC Provider",
+      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Mendix OIDC Provider (Mendix 10 compatible) vers:intdot/<6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 11 compatible) vers:intdot/<6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 9 compatible) vers:intdot/<4.3.0 (CVE-2026-124981) CVSS Vendor Equipment v3 8.7 Siemens Mendix OIDC Provider (Mendix 10 compatible) 1 Vulnerability Improper Verification of Cryptographic Signature Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-124981 Affected versions of the module do not properly validate the integrity of JWTs submitted to the OIDC Provider Token Introspection endpoint, allowing tokens to be associated with legitimate token records based solely on their jti value. This could allow unauthenticated remote attackers to hijack an account (sessi",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "0e8f4657c35cba4de71f",
+      "title": "CISA Malcolm",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264) CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 Vulnerabilities Generation of Error Message Containing Sensitive Information, Unintended Proxy or Intermediary ('Confused Deputy'), Improper Certificate Validation, Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'), Missing Authentication for Critical Function, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Incorrect Authorization Background Critical Infrastructure Sectors: Energy, Information Technology, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117672 Malcolm contains an information exposure vulnerability in the dashboa",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "9a6b1972d70b60543eeb",
+      "title": "Hitachi Energy RTU500 series CMU",
+      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/>=13.5.1|<=13.5.4, vers:RTU500_series_CMU_Firmware/>=13.6.1|<=13.6.3, vers:RTU500_series_CMU_Firmware/>=13.7.1|<=13.7.8, 13.8.1, vers:RTU500_series_CMU_Firmware/>=13.8.1|<=13.8.2, 13.9.1, vers:RTU500_series_CMU_Firmware/>=12.7.1|<=12.7.8, 13.8.2, 12.7.9, 13.9.2, 13.8.3 (CVE-2026-118370, CVE-2026-77214, CVE-2026-14569, CVE-2026-13137, CVE-2026-86143, CVE-2026-86139, CVE-2026-102633, CVE-2026-41080, CVE-2026-72522, CVE-2026-45186, CVE-2026-117610, CVE-2026-115506, CVE-2026-86138, CVE-2026-66046, CVE-2026-113351, CVE-2026-10765, CVE-2026-124754) CVSS Vendor Equipment v3 8.2 Hitachi Energy RTU500 series CMU Firmware 11 Vulnerabilities Use After Free, Buffer Access with Incorrect Length Value, Use of Externally-Controlled Forma",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "5a1af8d1da0144ab2c70",
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI - Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded() - A JIT-compiled decoder Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. This advisory covers the status of impact of various Siemens products. The following versions of Siemens Desigo CC, Siveillance Control are affected: Desigo CC Advanced Reporting V8 vers:all/* (CVE-2026-114938) Desigo CC Advanced Reporting V9 vers:all/* (CVE-2026-114938) Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "1bd7f1d6655524c1b5d7",
+      "title": "CEFALY Connected",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certain conditions, this could allow an unauthorized person nearby to interfere with communication between the device and the companion app. Read More 1 Affected Product CEFALY Connected vers:all/* Product Status: known_affected Remediations Vendor fix CEFALY has initiated a field action and distributed a notification letter to direct-to-consumer (DTC) patients via email on November 2, 2026. Patients are instructed to request a replacement device through the online portal at www.cefaly.com/fieldactio",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "3289945ca3644673c544",
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI - Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded() - A JIT-compiled decoder Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Industrial Edge are affected: Industrial Edge Device Kit vers:all/* () Industrial Edge Management Cloud vers:all/* () Industrial Edge Management Pro V1 vers:intdot/<1.15.21 (CVE-2026-114938) Industrial Edge Management Pro V2 vers:intdot/<2.3.3 (CVE-2026-114938) Industrial Edge Management Virtual vers:intdot/<3.0.3 (CVE-2026-114938) CVSS Vendor Equipment v3 8.1 Siemens Industrial Edge Device Kit 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufac",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "76850d267da58fdf0160",
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice. Failure to apply the remediations or mitigations described below may risk compromise of the affected products, which could result in takeover of the affected Java components by an unauthenticated attacker with network access. The following versions of Schneider Electric products are affected: Energy Management System Plus vers:all/* (CVE-2026-114938) EcoStruxure Energy Operation vers:all/* (CVE-2026-114938) PowerChute Network Shutdown vers:intdot/<=5.2 (CVE-2026-114938) PowerChute Serial Shutdown vers:intdot/<=1.6 (CVE-2026-114938) PowerChute Network Advanced vers:intdot/1.0.0|1.0.1 (CVE-2026-114938) EcoStruxure™ IT Data Center Expert vers:intdot/>=9.0 (CV",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "a276d2bf780f4e64c1a9",
+      "title": "Siemens Mendix Runtime",
+      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens Mendix Runtime are affected: Mendix Runtime V10 vers:all/* (CVE-2026-135278) Mendix Runtime V11 vers:intdot/<11.17.0 (CVE-2026-135278) Mendix Runtime V11.12 vers:intdot/<11.12.9 (CVE-2026-135278) Mendix Runtime V11.6 vers:all/* (CVE-2026-135278) Mendix Runtime V9 vers:intdot/<9.24.45 (CVE-2026-135278) CVSS Vendor Equipment v3 5.4 Siemens Mendix Runtime V10 1 Vulnerability Insufficient Session Expiration Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-135278 Affected versions of Mendix Runtime do not end existing sessions when a user account is set to inactive. The accoun",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "96dff9849c9caefc2651",
+      "title": "Siemens Industrial Edge",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge are affected: Industrial Edge Cloud Device (IECD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - arm64 vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - x86-64 vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Hub vers:all/* () Industrial Edge Management Cloud vers:all/* () Industrial Edge Management Pro V1 vers:all/* () Industrial Edge Management Pro V2 vers:all/* () Industrial Edge Management Virtual vers:all/* () Industrial Edge Own Device (IEOD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Virtual Device (IEVD) vers:all/* (CVE-2026-113425, CVE-2026-121810,",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "published": "2026-12-08T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "e6085cb28f31c05237ad",
@@ -136,7 +256,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "5601fa96675c879ecf63",
@@ -148,7 +268,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "4588ad837963f7452a92",
@@ -160,7 +280,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "3ae4c4d02ee51a8f3fc2",
@@ -172,7 +292,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "1cc6be2e4392bc2e297a",
@@ -184,7 +304,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "d01639802d6783b34f92",
@@ -196,7 +316,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -208,7 +328,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "5692d46f08c88da1c079",
@@ -220,7 +340,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "4588ad837963f7452a92",
@@ -232,7 +352,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "8f095b40c49aa172b597",
@@ -244,7 +364,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "14c92ff63c41cddb0afa",
@@ -256,19 +376,19 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "bc2f2083c4e37a0ef114",
       "title": "Test NOAA News Item",
-      "summary": "Test NOAA News Item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Download Image December 2, 2026 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque si",
+      "summary": "Test NOAA News Item Subtitle - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Download Image December 2, 2026 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilis",
       "url": "https://www.noaa.gov/news/test-noaa-news-item",
       "published": "2026-12-02T16:45:23Z",
       "source": "NOAA News",
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "7c09fd363be37a334695",
@@ -280,7 +400,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "d4f8cd0ea780fd43561d",
@@ -292,7 +412,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "2423b10694f5647ab346",
@@ -304,7 +424,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "a33a1b5bc30be12a076b",
@@ -316,7 +436,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "c7e396a1e52cd12b94bc",
@@ -328,7 +448,19 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
+    },
+    {
+      "id": "ce76384f13a6ac276687",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. Actions to Take AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued. Organizations should continue to apply defense-in-depth principles, which are even more important as cyber th",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "published": "2026-11-30T12:00:00Z",
+      "source": "CISA Cybersecurity Advisories",
+      "domain": "cisa.gov",
+      "independent_title_matches": 1,
+      "evidence_status": "single-official-source",
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "915ba1bcfc169ae11eaf",
@@ -340,19 +472,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "ce76384f13a6ac276687",
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. Actions to Take AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued. Organizations should continue to apply defense-in-depth principles, which are even more important as cyber threat actors expand their reach. CISA urges organizations to immediately take the following actions t",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "published": "2026-11-30T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "8766da98dfcd1cb1804a",
@@ -364,7 +484,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "0e5c5d3fc41f6a6ae49a",
@@ -376,7 +496,7 @@
       "domain": "cisa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "8e7507ab4c3ad64355cf",
@@ -388,7 +508,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "96ed2904e0cb632e11bb",
@@ -400,55 +520,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "8766da98dfcd1cb1804a",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability CVE-2026-132165 Drupal Core Remote Code Execution Vulnerability CVE-2026-132224 Optimizely Web Experimentation External Control of Critical State Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "published": "2026-11-24T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "ff97c1423c63cc1be0ac",
-      "title": "Danfoss AK-SM 8xxA Series",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA <=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulnerability Stack-based Buffer Overflow Background Critical Infrastructure Sectors: Commercial Facilities Countries/Areas Deployed: Worldwide Company Headquarters Location: Denmark Vulnerabilities CVE-2026-129713 A stack-based buffer overflow in an unauthenticated CGI handler of the Danfoss AK-SM 8xxA Series controller allows remote attackers to send specially crafted HTTP/S POST requests, leading to memory corruption, webserver restart and hypothetically potential arbitrary code execution with webserver privileges. Authentication is not required to exploit this vulnerability. Read More 1 Affected Product Danfoss AK-SM8xxA <=5.4.0 Product Status: known_affected Remediations Mitigation This vulnerability will be addressed in an upcoming Danfoss AK-SM 800A Series software release (version 5.5.x). In addition, Danfoss will remove the ability for users to disable Strict Mode in future software rel",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-      "published": "2026-11-24T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "0a7111497f409b3737c9",
-      "title": "AutomationDirect C-More EA9 Programming Software",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA9 Programming Software are affected: C-More EA9 Programming Software <=V6.80 (CVE-2026-127280) CVSS Vendor Equipment v3 7.8 AutomationDirect C-More EA9 Programming Software 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-127280 C-More EA9 Programming Software V6.80 does not adequately validate data read from a project file before using it in heap memory operations. A crafted file causes a heap buffer overrun during file open, resulting in heap corruption and instability within the application. An attacker can exploit this vulnerability by convincing a user to open a malicious project file delivered through common distribution channels such as email, file sharing, or removable media. Re",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-      "published": "2026-11-24T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "4beffb548d68d2751472",
-      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to potentially execute arbitrary code. The following versions of Schneider Electric EcoStruxure Power Build Rapsody software are affected: EcoStruxure Power Build Rapsody software vers:generic/<=2.9.1.0_FR, 2.9.12.0101_FR, vers:generic/<=2.8.5.0301_ESP, 2.9.5.0000_ESP, vers:generic/<=2.8.7.0101_PT, 2.9.7.0000_PT, vers:generic/<=2.8.8.0201_BEL(FR), 2.9.8.0000_BELFR, vers:generic/<=2.8.3.0201_BEL(EN), 2.9.3.0000_BELEN, vers:generic/<=2.8.4.0401_INT(EN), 2.9.4.0000_INTEN, vers:generic/<=2.8.6.0000_INT(FR), 2.9.6.0000_INTFR, vers:generic/<=2.8.2.0000_NL, 2.9.6.0000_NL (CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, C",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-      "published": "2026-11-24T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "8144d7a997f6498a8eb2",
@@ -460,7 +532,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "ac388fb5195bf7cca681",
@@ -472,7 +544,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "e6f3014e9035d24b740b",
@@ -484,7 +556,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "c2750e1c8b7f4ddea3cd",
@@ -496,19 +568,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "915ba1bcfc169ae11eaf",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability CVE-2026-134624 N-able Mail Assure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 a",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "published": "2026-11-23T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "9b30d5f80ef64b03f6d8",
@@ -520,55 +580,7 @@
       "domain": "noaa.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "affd612b50cbdaed13ed",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability CVE-2026-76466 Cisco Expressway Series Use of Hard-coded Credentials Vulnerability CVE-2026-123890 VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-129448 Apache Roller Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action ",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "published": "2026-11-20T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "c835860f0f4d775fae78",
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Runtime 1 Vulnerability Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-126088 In Autonomy Logic OpenPLC Runtime versions 4.2.4 and prior, a race condition allows multiple concurrent requests to pass the existence check before any user is committed, resulting in several unauthenticated admin accounts being created. Read More 1 Affected Product Autonomy Logic OpenPLC Runtime <=4.2.4 Product Status: known_affected Remediations Vendor fix Update to OpenPLC Runtime version 4.3.0 or later. Additional Metrics Relevant CWE: CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') CVS",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "published": "2026-11-19T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "49f8242b18444aa2e63e",
-      "title": "Elecbrakes EB2, VM1, ELBC2000",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of Elecbrakes EB2, VM1, ELBC2000 are affected: EB2 <=3.0.4.2.0 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) ELBC2000 vers:all/* (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) VM1 <1.3.4.2.1 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) CVSS Vendor Equipment v3 9.6 Elecbrakes EB2 3 Vulnerabilities Exposed Dangerous Method or Function, Authentication Bypass by Capture-replay, Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Transportation Systems Countries/Areas Deployed: Australia, New Zealand Company Headquarters Location: Australia Vulnerabilities Expand All + CVE-2026-124281 The affected product uses an unprotected firmware-update channel, which may allow for unauthorized firmware modification. Read More 3 Affected Products Elecbrakes EB2 <=3.0.4.2.0 Product Status: known_affected Remediations Vendor fix Elecbrakes has released updated firmware (EB2 3.0.4",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-      "published": "2026-11-19T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "b60129b13cc01f904732",
-      "title": "libumqtt",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt <=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt libumqtt 1 Vulnerability Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology, Transportation Systems, Water and Wastewater Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-125132 The affected product is vulnerable to an integer underflow which may allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. Read More 1 Affected Product libumqtt libumqtt <=1.1.1 Product Status: known_affected Remediations None available The repository owners of libumqtt did not respond to CISA's request for coordination. Users are encouraged to reach out to libumqtt for support. Their GitHub page is located at https://github.com/zhaojh329/libumqtt. Additional Metrics Relevant CWE: CWE-191 Integer Underflow (Wrap or Wraparound) CVSS Version Ba",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-      "published": "2026-11-19T12:00:00Z",
-      "source": "CISA Cybersecurity Advisories",
-      "domain": "cisa.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "0b954475fa126c3a24ec",
@@ -580,7 +592,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "ec0276ff9db8b85faeeb",
@@ -592,7 +604,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "aef890617c92bb51c7ed",
@@ -604,7 +616,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "26eb1629bcdeba9197ba",
@@ -616,7 +628,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "02294328e30041414a3d",
@@ -628,7 +640,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "e6402c6c05059a349d5c",
@@ -640,7 +652,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "28c35a5e13961a527180",
@@ -652,7 +664,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "39432cd444f57ae6d75e",
@@ -664,19 +676,7 @@
       "domain": "nsf.gov",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
-    },
-    {
-      "id": "f2f1f7631bd454b7832b",
-      "title": "Podcast: Could holographic 3D printing be real?",
-      "summary": "U.S. National Science Foundation-supported researcher Rajesh Menon discusses his work combining optical systems with cutting-edge nanofabrication...",
-      "url": "https://www.nsf.gov/news/podcast-could-holographic-3d-printing-be-real",
-      "published": "2026-10-06T21:02:14Z",
-      "source": "National Science Foundation News",
-      "domain": "nsf.gov",
-      "independent_title_matches": 1,
-      "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "6366c97bf45de0da5dc9",
@@ -688,7 +688,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "e0087cfed1bbc7187fd0",
@@ -700,7 +700,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "102fa62225750c364e63",
@@ -712,7 +712,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "09f27adf3f776d50b9d3",
@@ -724,7 +724,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "53f1277d13a3fac0ca80",
@@ -736,7 +736,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "f3f4935ba80eca86c991",
@@ -748,7 +748,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "906720de1fad91526eef",
@@ -760,7 +760,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "c867853f82a5999de7ae",
@@ -772,7 +772,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "566f0d795f177f81ec9c",
@@ -784,7 +784,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "f90ffb67626ad173d6fd",
@@ -796,7 +796,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "d3d66043fdcb35f4057d",
@@ -808,7 +808,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "beb09b9d78deff6a3589",
@@ -820,7 +820,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "dda08d1d5e6a04903c8d",
@@ -832,7 +832,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "289f736c35e4a33256e8",
@@ -844,7 +844,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "c5f99680362527299a18",
@@ -856,7 +856,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "aec6e5a5d9b94b027850",
@@ -868,7 +868,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "6083f757f1111b9bf295",
@@ -880,7 +880,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "8cb68c9149f761194381",
@@ -892,7 +892,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     },
     {
       "id": "b84ac5b0f3322f42f753",
@@ -904,7 +904,7 @@
       "domain": "who.int",
       "independent_title_matches": 1,
       "evidence_status": "single-official-source",
-      "checked_at": "2026-12-08T10:58:19.131774Z"
+      "checked_at": "2026-12-08T23:35:45.030421Z"
     }
   ]
 }
